@@ -1,0 +1,16 @@
+com\governance\exception\GlobalExceptionHandler$ErrorResponse.class
+com\governance\exception\GlobalExceptionHandler.class
+com\governance\model\Policy.class
+com\governance\dto\ActorRequest.class
+com\governance\dto\CreatePolicyRequest.class
+com\governance\exception\InvalidStateTransitionException.class
+com\governance\exception\PolicyNotFoundException.class
+com\governance\GovernanceServiceApplication.class
+com\governance\controller\PolicyController.class
+com\governance\repository\PolicyRepository.class
+com\governance\model\event\PolicyEvent.class
+com\governance\exception\KafkaPublishException.class
+com\governance\service\PolicyService.class
+com\governance\dto\PolicyResponse.class
+com\governance\kafka\PolicyEventProducer.class
+com\governance\model\PolicyStatus.class

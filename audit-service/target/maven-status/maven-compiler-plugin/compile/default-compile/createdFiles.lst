@@ -1,0 +1,6 @@
+com\audit\consumer\AuditEventConsumer.class
+com\audit\repository\AuditRecordRepository.class
+com\audit\model\PolicyEvent.class
+com\audit\service\AuditRecordService.class
+com\audit\AuditServiceApplication.class
+com\audit\model\AuditRecord.class
